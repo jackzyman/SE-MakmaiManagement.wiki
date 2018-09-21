@@ -7,6 +7,6 @@
 ## User Story
 ![userstory1](https://www.img.live/images/2018/09/21/5.png)
 ## Sprint1
-![sprint1](https://www.img.live/images/2018/09/21/6.png)
+![sprint1](https://www.img.live/images/2018/09/21/9.png)
 ## BurnDown Chart
-![burndown](https://www.img.live/images/2018/09/21/7.png)
+![burndownchart](https://www.img.live/images/2018/09/21/8.png)
