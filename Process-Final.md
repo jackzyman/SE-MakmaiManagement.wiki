@@ -1,1 +1,1 @@
-https://docs.google.com/presentation/d/14Woz4C2Z7SH03h8kFWOO5pHD0utTluRhMtdBHPxdXxs/edit#slide=id.g4bc1b38c1d_2_235
+Get link : https://docs.google.com/presentation/d/14Woz4C2Z7SH03h8kFWOO5pHD0utTluRhMtdBHPxdXxs/edit#slide=id.g4bc1b38c1d_2_235
